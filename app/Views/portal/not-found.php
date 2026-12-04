@@ -1,0 +1,1 @@
+<section class="section-block"><div class="container"><div class="empty-state"><i class="bi bi-search"></i><h1>Não encontramos esta página</h1><p>O endereço pode estar incorreto ou o conteúdo pode não estar disponível.</p><a class="btn btn-primary" href="<?= url('portal.php') ?>">Voltar ao início</a></div></div></section>
