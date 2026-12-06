@@ -27,12 +27,12 @@
                     <li class="nav-item"><a class="nav-link" href="<?= url('portal.php?r=content/index') ?>">Pesquisar conteúdos</a></li>
                     <?php if ($currentUser): ?>
                         <li class="nav-item"><a class="nav-link" href="<?= url('portal.php?r=content/create') ?>"><i class="bi bi-plus-circle me-1"></i>Compartilhar</a></li>
-                        <?php if (($currentUser['tipo_user'] ?? '') === 'admin'): ?>
+                        <?php if (($currentUser['tipo_user'] ?? '') === 'admin'): //Validação admim?>
                             <li class="nav-item"><a class="nav-link" href="<?= url('portal.php?r=admin/index') ?>"><i class="bi bi-shield-lock me-1"></i>Administração</a></li>
                         <?php endif; ?>
                         <li class="nav-item dropdown">
                             <a class="nav-link dropdown-toggle d-flex align-items-center gap-2" href="#" id="profileMenu" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                                <?php if (!empty($currentUser['foto_perfil'])): ?>
+                                <?php if (!empty($currentUser['foto_perfil'])): ?> 
                                     <img class="avatar avatar-small" src="<?= url($currentUser['foto_perfil']) ?>" alt="">
                                 <?php else: ?>
                                     <span class="avatar avatar-small avatar-placeholder"><i class="bi bi-person"></i></span>

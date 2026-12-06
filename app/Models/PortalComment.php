@@ -4,7 +4,7 @@ namespace App\Models;
 // Model responsável por falar diretamente com a tabela 'comentario' no banco de dados (listar, criar, denunciar, editar, apagar e moderar)
 class PortalComment
 {
-    // Essa função busca no banco todos os comentários visíveis de uma publicação, trazendo junto os dados do autor (nome, foto, se é especialista)
+    // Essa função busca no banco todos os comentários visíveis de uma publicação, trazendo junto os dados do autor (nome, se é especialista)
     public static function byContent(int $contentId): array
     {
         $statement = Database::connect()->prepare(
